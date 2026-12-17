@@ -5,6 +5,8 @@
 ✉️ [ilian.bontchev@gmail.com](mailto:ilian.bontchev@gmail.com)  
 🐙 [github.com/IlianML](https://github.com/IlianML)  
 
+📄 [Full Resume / CV (Notion)](https://clammy-zucchini-bbd.notion.site/Ilian-Bontchev-Data-Scientist-ML-Engineer-43928e0ed087806fbbc3f4ce380304d9?source=copy_link)
+
 ---
 
 ## About Me
